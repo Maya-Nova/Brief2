@@ -1,0 +1,16 @@
+/* Reset and basic body styling */
+body, html {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #141414; /* dark background fallback */
+  font-family: 'Orbit', Helvetica, Arial, sans-serif,;
+}
+
+/* Make canvas full-screen */
+canvas {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
